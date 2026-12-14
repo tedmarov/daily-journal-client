@@ -1,4 +1,4 @@
-import React from "react"
+import React from "react";
 import { EntryProvider } from "./components/EntryProvider";
 import { EntryForm } from "./components/EntryForm";
 import { EntryList } from "./components/EntryList";
