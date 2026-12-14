@@ -17,7 +17,16 @@
       "underscore": "1.13.8"
     },
     "react-scripts": {
-      "resolve-url-loader": "5.0.0"
+      "resolve-url-loader": "5.0.0",
+      "@svgr/webpack": "8.1.0"
+    },
+    "serialize-javascript": "7.1.5",
+    "http-proxy-agent": {
+      "@tootallnate/once": "3.0.1"
+    },
+    "css-what": "8.1.0",
+    "sockjs": {
+      "uuid": "14.0.0"
     }
   },
   "scripts": {
