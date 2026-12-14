@@ -12,7 +12,10 @@
   },
   "overrides": {
     "selfsigned": "1.10.13",
-    "websocket-driver": "0.8.3"
+    "websocket-driver": "0.8.3",
+    "jsonpath": {
+      "underscore": "1.13.8"
+    }
   },
   "scripts": {
     "start": "react-scripts start",
