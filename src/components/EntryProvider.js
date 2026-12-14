@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useCallback, useState } from "react";
 
 /*
     The context is imported and used by individual components
@@ -13,17 +13,17 @@ export const EntryProvider = props => {
   const [entries, setEntries] = useState([]);
   const [entry, setEntry] = useState({})
 
-  const getEntries = () => {
+  const getEntries = useCallback(() => {
     return fetch("http://localhost:8088/entries")
       .then(res => res.json())
       .then(setEntries);
-  };
+  }, []);
 
-  const searchEntries = (searchTerm) => {
+  const searchEntries = useCallback((searchTerm) => {
     return fetch(`http://localhost:8088/entries?q=${searchTerm}`)
       .then(res => res.json())
       .then(setEntries);
-  };
+  }, []);
 
   const getEntryById = id => {
     return fetch(`http://localhost:8088/entries/${id}`)

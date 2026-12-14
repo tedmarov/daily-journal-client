@@ -13,7 +13,7 @@ export const EntryList = () => {
   useEffect(() => {
     getEntries()
       .then(getMoods)
-  }, []);
+  }, [getEntries, getMoods]);
 
   useEffect(() => {
     setEntries(entries)
@@ -21,7 +21,7 @@ export const EntryList = () => {
 
   useEffect(() => {
     searchEntries(searchedTerm)
-  }, [searchedTerm])
+  }, [searchedTerm, searchEntries])
 
 
   const filterAllEntries = (event) => {

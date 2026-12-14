@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useCallback, useState } from "react";
 
 /*
     The context is imported and used by individual components
@@ -12,11 +12,11 @@ export const MoodContext = React.createContext();
 export const MoodProvider = props => {
   const [moods, setMoods] = useState([]);
 
-  const getMoods = () => {
+  const getMoods = useCallback(() => {
     return fetch("http://localhost:8088/moods")
       .then(res => res.json())
       .then(setMoods);
-  };
+  }, []);
   return (
     <MoodContext.Provider
       value={{
