@@ -11,7 +11,7 @@ export const EntryForm = (props) => {
 
     useEffect(() => {
         getMoods()
-    }, [])
+    }, [getMoods])
 
     useEffect(() => {
         if ('id' in entry) {
