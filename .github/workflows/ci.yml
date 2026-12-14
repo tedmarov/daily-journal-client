@@ -21,5 +21,6 @@ jobs:
         with:
           node-version: "22"
       - run: npm ci --no-audit --no-fund
-      - run: npm test -- --watch=false --runInBand
+      - run: npm run lint
+      - run: npm test -- --run --coverage
       - run: npm run build
