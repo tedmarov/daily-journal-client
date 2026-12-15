@@ -11,7 +11,7 @@ afterEach(() => {
 });
 
 test("provider request functions remain stable when their state changes", async () => {
-  global.fetch = jest.fn(() => Promise.resolve({ json: () => Promise.resolve([]) }));
+  global.fetch = vi.fn(() => Promise.resolve({ json: () => Promise.resolve([]) }));
   let latest;
 
   const Consumer = () => {
@@ -43,7 +43,7 @@ test("provider request functions remain stable when their state changes", async 
 });
 
 test("entry effects fetch once on load and again for a new search", async () => {
-  global.fetch = jest.fn(() => Promise.resolve({ json: () => Promise.resolve([]) }));
+  global.fetch = vi.fn(() => Promise.resolve({ json: () => Promise.resolve([]) }));
   let rendered;
 
   await act(async () => {
